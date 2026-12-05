@@ -2,7 +2,7 @@
 
 ![Global Stock Analyzer](https://img.shields.io/badge/Version-1.0.0-blue)
 ![React](https://img.shields.io/badge/React-18.0.0-61DAFB?logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-16.x-339933?logo=node.js)
+![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?logo=node.js)
 ![MongoDB](https://img.shields.io/badge/MongoDB-5.0-47A248?logo=mongodb)
 
 ## 📈 Overview
@@ -26,7 +26,7 @@ Global Stock Analyzer is a comprehensive web application for analyzing and compa
 
 ### Prerequisites
 
-- Node.js (v16.x or higher)
+- Node.js 20 or later (required for the frontend)
 - MongoDB (v5.0 or higher)
 - npm or yarn
 
